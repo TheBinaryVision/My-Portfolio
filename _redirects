@@ -1,0 +1,19 @@
+# Redirect /index.html to clean root URL
+/index.html      /                301!
+
+# Redirect .html URLs to clean extensionless URLs
+/projects.html   /projects        301!
+/exp.html        /experience      301!
+/ach.html        /achievements    301!
+/contacts.html   /contact         301!
+
+# Serve clean extensionless URLs internally (no .html shown in browser)
+/projects        /projects.html   200
+/experience      /exp.html        200
+/achievements    /ach.html        200
+/contact         /contacts.html   200
+
+# Short filename aliases without .html
+/exp             /exp.html        200
+/ach             /ach.html        200
+/contacts        /contacts.html   200

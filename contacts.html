@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Roshan Vishwakarma</title>
     <meta name="description" content="Get in touch with Roshan Vishwakarma — open to collaboration, work, and new opportunities.">
+    <meta property="og:title" content="Contact | Roshan Vishwakarma">
+    <meta property="og:description" content="Reach out to Roshan Vishwakarma for Software Engineering, Full-Stack Web, or Robotics opportunities.">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="favicon1.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -23,11 +26,23 @@
             <li><a href="ach.html">Achievements</a></li>
             <li><a href="contacts.html" class="active nav-cta">Contact</a></li>
         </ul>
-        <button class="hamburger" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+        <div class="nav-actions">
+            <a href="media/Roshan_Vishwakarma_Resume_Dec_2026.pdf" class="nav-resume-btn" download aria-label="Download Resume"><i class="fas fa-download"></i> <span>Resume</span></a>
+            <button type="button" class="theme-toggle" aria-label="Switch to light mode" title="Light Mode"><i class="fas fa-sun"></i></button>
+            <button type="button" class="hamburger" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+        </div>
     </nav>
 
     <main>
     <div class="page-hero">
+        <a href="https://prashicare.com" target="_blank" rel="noopener noreferrer" class="page-qr-corner" aria-label="Scan QR code or click to visit Prashi Care startup website">
+            <img src="media/Prashi-care-website-qr-code.png" alt="QR code for Prashi Care startup website">
+            <div class="hero-qr-meta">
+                <span class="hero-qr-label">My Startup</span>
+                <span class="hero-qr-title">Prashi Care</span>
+                <span class="hero-qr-hint">Scan to visit <i class="fas fa-external-link-alt"></i></span>
+            </div>
+        </a>
         <span class="section-label">Get In Touch</span>
         <h1 class="gradient-text">Let's Connect</h1>
         <p>Whether it's a job opportunity, collaboration, or just a hello — my inbox is always open.</p>
@@ -60,35 +75,45 @@
                 </p>
 
                 <div class="contact-links">
-                    <a href="mailto:roshanvishwakarma1166@gmail.com" class="contact-link">
-                        <i class="fas fa-envelope"></i>
+                    <div class="contact-link-row">
+                        <a href="mailto:roshanvishwakarma1166@gmail.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <div style="font-weight:600; font-size:0.88rem; color:var(--text);">Email</div>
+                                <div style="font-size:0.8rem;">roshanvishwakarma1166@gmail.com</div>
+                            </div>
+                        </a>
+                        <button type="button" class="copy-email-btn js-copy-email" data-email="roshanvishwakarma1166@gmail.com" aria-label="Copy email address"><i class="fas fa-copy"></i> Copy</button>
+                    </div>
+                    <a href="tel:+917219041181" class="contact-link">
+                        <i class="fas fa-phone"></i>
                         <div>
-                            <div style="font-weight:600; font-size:0.88rem; color:var(--text);">Email</div>
-                            <div style="font-size:0.8rem;">roshanvishwakarma1166@gmail.com</div>
+                            <div style="font-weight:600; font-size:0.88rem; color:var(--text);">Phone</div>
+                            <div style="font-size:0.8rem;">+91-7219041181</div>
                         </div>
                     </a>
-                    <a href="https://linkedin.com/in/roshan" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <a href="https://www.linkedin.com/in/naam-roshan/" target="_blank" rel="noopener noreferrer" class="contact-link">
                         <i class="fab fa-linkedin-in"></i>
                         <div>
                             <div style="font-weight:600; font-size:0.88rem; color:var(--text);">LinkedIn</div>
-                            <div style="font-size:0.8rem;">linkedin.com/in/roshan-vishwakarma</div>
+                            <div style="font-size:0.8rem;">linkedin.com/in/naam-roshan</div>
                         </div>
                     </a>
-                    <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <a href="https://github.com/TheBinaryVision/" target="_blank" rel="noopener noreferrer" class="contact-link">
                         <i class="fab fa-github"></i>
                         <div>
                             <div style="font-weight:600; font-size:0.88rem; color:var(--text);">GitHub</div>
-                            <div style="font-size:0.8rem;">github.com/roshan-vishwakarma</div>
+                            <div style="font-size:0.8rem;">github.com/TheBinaryVision</div>
                         </div>
                     </a>
-                    <a href="#" class="contact-link">
+                    <div class="contact-link">
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
                             <div style="font-weight:600; font-size:0.88rem; color:var(--text);">Location</div>
-                            <div style="font-size:0.8rem;">Mumbai, Maharashtra · Open to Remote</div>
+                            <div style="font-size:0.8rem;">Mumbai, Maharashtra - 401209</div>
                         </div>
-                    </a>
-                    <a href="media/resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-link" download>
+                    </div>
+                    <a href="media/Roshan_Vishwakarma_Resume_Dec_2026.pdf" target="_blank" rel="noopener noreferrer" class="contact-link" download>
                         <i class="fas fa-file-pdf"></i>
                         <div>
                             <div style="font-weight:600; font-size:0.88rem; color:var(--text);">Resume / CV</div>
@@ -101,10 +126,12 @@
                 <div style="margin-top:2rem;">
                     <p style="font-size:0.8rem; color:var(--text-dim); margin-bottom:0.75rem; text-transform:uppercase; letter-spacing:0.08em; font-weight:600;">Find me on</p>
                     <div class="social-icons" style="justify-content:flex-start;">
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/naam-roshan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/TheBinaryVision/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://leetcode.com/u/NaamRoshan/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+                        <a href="https://www.hackerrank.com/profile/BinaryVision" target="_blank" rel="noopener noreferrer" aria-label="HackerRank"><i class="fab fa-hackerrank"></i></a>
+                        <a href="https://www.cloudskillsboost.google/public_profiles/f08d67af-7267-45ab-ab5a-aad47c2a1a9c" target="_blank" rel="noopener noreferrer" aria-label="Google Cloud Profile"><i class="fas fa-cloud"></i></a>
+                        <a href="https://drive.google.com/drive/folders/1C53zxrJppIcUSANDr6hnjKm4Kh0Isr-Q?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="All Certificates"><i class="fas fa-certificate"></i></a>
                     </div>
                 </div>
             </div>
@@ -114,8 +141,11 @@
                 <h3 style="font-family:'Syne',sans-serif; font-weight:700; margin-bottom:0.3rem; font-size:1.1rem;">Send a Message</h3>
                 <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:1.5rem;">I typically respond within 24 hours.</p>
 
-                <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-                    <!-- Replace YOUR_FORM_ID with your Formspree endpoint after signing up at formspree.io -->
+                <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="contact">
+                    <p class="hidden-honeypot">
+                        <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                    </p>
                     <input type="hidden" name="_subject" value="New Portfolio Contact — Roshan Vishwakarma">
                     <input type="hidden" name="_replyto" value="">
                     <div class="form-group">
@@ -156,7 +186,7 @@
         <div class="accordion" style="max-width: 700px; margin: 0 auto;">
 
             <div class="accordion-item fade-in">
-                <button class="accordion-header">
+                <button type="button" class="accordion-header">
                     Are you open to remote work?
                     <i class="fas fa-chevron-down"></i>
                 </button>
@@ -168,7 +198,7 @@
             </div>
 
             <div class="accordion-item fade-in">
-                <button class="accordion-header">
+                <button type="button" class="accordion-header">
                     What type of roles are you looking for?
                     <i class="fas fa-chevron-down"></i>
                 </button>
@@ -180,7 +210,7 @@
             </div>
 
             <div class="accordion-item fade-in">
-                <button class="accordion-header">
+                <button type="button" class="accordion-header">
                     Do you take on freelance projects?
                     <i class="fas fa-chevron-down"></i>
                 </button>
@@ -192,7 +222,7 @@
             </div>
 
             <div class="accordion-item fade-in">
-                <button class="accordion-header">
+                <button type="button" class="accordion-header">
                     What is your notice period?
                     <i class="fas fa-chevron-down"></i>
                 </button>
@@ -211,24 +241,41 @@
         <h2>Other Ways to <span class="gradient-text">Reach Me</span></h2>
         <p>Prefer a different channel? Find me on any of the platforms below.</p>
         <div class="connect-links">
-            <a href="media/resume.pdf" target="_blank" rel="noopener noreferrer" class="connect-link primary" download><i class="fas fa-download"></i> Download Resume</a>
+            <a href="media/Roshan_Vishwakarma_Resume_Dec_2026.pdf" target="_blank" rel="noopener noreferrer" class="connect-link primary" download><i class="fas fa-download"></i> Download Resume</a>
             <a href="mailto:roshanvishwakarma1166@gmail.com" class="connect-link"><i class="fas fa-envelope"></i> roshanvishwakarma1166@gmail.com</a>
-            <a href="https://linkedin.com/in/roshan" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
-            <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-github"></i> GitHub</a>
-            <a href="https://twitter.com/roshan" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-twitter"></i> Twitter / X</a>
+            <a href="https://www.linkedin.com/in/naam-roshan/" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            <a href="https://github.com/TheBinaryVision/" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://leetcode.com/u/NaamRoshan/" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fas fa-code"></i> LeetCode</a>
+            <a href="https://www.hackerrank.com/profile/BinaryVision" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-hackerrank"></i> HackerRank</a>
         </div>
     </div>
     </main>
 
     <footer class="footer">
         <div class="footer-left">
-            <p>© 2025 Roshan Vishwakarma. All Rights Reserved.</p>
+            <p>© 2026 Roshan Vishwakarma. All Rights Reserved.</p>
         </div>
+        <div class="footer-quick-links" aria-label="Footer quick links">
+            <a href="index.html#about">About</a>
+            <a href="exp.html">Experience</a>
+            <a href="projects.html">Projects</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="ach.html#management">Leadership</a>
+            <a href="contacts.html">Contact</a>
+        </div>
+        <button type="button" class="back-to-top-footer" aria-label="Back to top"><i class="fas fa-arrow-up"></i> Back to Top</button>
+        <a href="https://prashicare.com" target="_blank" rel="noopener noreferrer" class="footer-qr-card" aria-label="Scan QR code to visit Prashi Care startup website">
+            <img src="media/Prashi-care-website-qr-code.png" alt="QR code for Prashi Care">
+            <div class="hero-qr-meta">
+                <span class="hero-qr-label">My Startup</span>
+                <span class="hero-qr-title">Prashi Care</span>
+            </div>
+        </a>
         <div class="social-icons">
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/naam-roshan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/TheBinaryVision/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://leetcode.com/u/NaamRoshan/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+            <a href="https://www.hackerrank.com/profile/BinaryVision" target="_blank" rel="noopener noreferrer" aria-label="HackerRank"><i class="fab fa-hackerrank"></i></a>
         </div>
     </footer>
 

@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Roshan Vishwakarma</title>
     <meta name="description" content="Full project portfolio of Roshan Vishwakarma — web apps, AI tools, and more.">
+    <meta property="og:title" content="Projects | Roshan Vishwakarma">
+    <meta property="og:description" content="Full-stack web applications and C++ robotics firmware projects by Roshan Vishwakarma.">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="favicon1.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -23,36 +26,310 @@
             <li><a href="ach.html">Achievements</a></li>
             <li><a href="contacts.html" class="nav-cta">Contact</a></li>
         </ul>
-        <button class="hamburger" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+        <div class="nav-actions">
+            <a href="media/Roshan_Vishwakarma_Resume_Dec_2026.pdf" class="nav-resume-btn" download aria-label="Download Resume"><i class="fas fa-download"></i> <span>Resume</span></a>
+            <button type="button" class="theme-toggle" aria-label="Switch to light mode" title="Light Mode"><i class="fas fa-sun"></i></button>
+            <button type="button" class="hamburger" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+        </div>
     </nav>
 
     <!-- ── PROJECTS HERO ── -->
     <main>
     <div class="page-hero">
+        <a href="https://prashicare.com" target="_blank" rel="noopener noreferrer" class="page-qr-corner" aria-label="Scan QR code or click to visit Prashi Care startup website">
+            <img src="media/Prashi-care-website-qr-code.png" alt="QR code for Prashi Care startup website">
+            <div class="hero-qr-meta">
+                <span class="hero-qr-label">My Startup</span>
+                <span class="hero-qr-title">Prashi Care</span>
+                <span class="hero-qr-hint">Scan to visit <i class="fas fa-external-link-alt"></i></span>
+            </div>
+        </a>
         <span class="section-label">Portfolio</span>
         <h1 class="gradient-text">My Projects</h1>
-        <p>A curated showcase of things I've built — from full-stack applications to AI experiments.</p>
+        <p>17 projects across 6 domains (4 deployed live) — from full-stack web apps and browser extensions to C++ robotics firmware.</p>
     </div>
 
     <section class="section">
 
         <!-- Filter Tabs -->
         <div class="filter-tabs">
-            <button class="filter-tab active" data-filter="all">All Projects</button>
-            <button class="filter-tab" data-filter="completed">Completed</button>
-            <button class="filter-tab" data-filter="working">Working</button>
-            <button class="filter-tab" data-filter="grouped">Grouped</button>
-            <button class="filter-tab" data-filter="single">Single</button>
+            <button type="button" class="filter-tab active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-tab" data-filter="fullstack-web">Full-Stack Web</button>
+            <button type="button" class="filter-tab" data-filter="frontend-api">Frontend / API</button>
+            <button type="button" class="filter-tab" data-filter="browser-extension">Browser Extensions</button>
+            <button type="button" class="filter-tab" data-filter="security">Security</button>
+            <button type="button" class="filter-tab" data-filter="python-desktop">Python / Desktop</button>
+            <button type="button" class="filter-tab" data-filter="robotics">Robotics &amp; C++</button>
+            <button type="button" class="filter-tab" data-filter="completed">Completed</button>
+            <button type="button" class="filter-tab" data-filter="working">Working</button>
+            <button type="button" class="filter-tab" data-filter="grouped">Grouped</button>
+            <button type="button" class="filter-tab" data-filter="single">Single</button>
         </div>
 
         <!-- Projects Grid -->
         <div class="projects-grid">
 
-            <!-- Project 1 -->
+            <!-- Added: Pulse-API -->
+            <div class="project-card fade-in" data-category="completed single frontend-api">
+                <div class="project-img">
+                    <img src="media/Pulse_api.png" alt="Pulse-API Real-Time Weather and News Dashboard">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Pulse-API — Real-Time Weather &amp; News Dashboard</h3>
+                    <span class="success-tag"><i class="fas fa-bolt"></i> Frontend / API Integration</span>
+                    <p>A responsive, zero-framework web application that aggregates real-time city weather data and the top 5 latest Indian news headlines using asynchronous JavaScript (Fetch API).</p>
+                    <ul class="project-highlights">
+                        <li>Instant city-based weather lookup powered by WeatherStack API.</li>
+                        <li>Live feed of the top 5 latest news headlines from India via NewsAPI.org.</li>
+                        <li>Non-blocking asynchronous data fetching with <code>fetch()</code> for immediate UI updates.</li>
+                        <li>Clean, minimal, mobile-first responsive interface.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Vanilla JavaScript</span>
+                        <span>Fetch API</span>
+                        <span>WeatherStack API</span>
+                        <span>NewsAPI.org</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://pulse-responsive.netlify.app/" target="_blank" rel="noopener noreferrer" class="link-btn">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://github.com/TheBinaryVision/Pulse-API" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="pulse-api"><i class="fas fa-file-alt"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: Time Tracking & Productivity Chrome Extension -->
+            <div class="project-card fade-in" data-category="completed single fullstack-web browser-extension">
+                <div class="project-img">
+                    <img src="media/Chrome-extension.png" alt="Time Tracking and Productivity Chrome Extension">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Time Tracking &amp; Productivity Chrome Extension</h3>
+                    <span class="success-tag"><i class="fas fa-clock"></i> ~30% Faster Research</span>
+                    <p>A full-stack Chrome extension featuring background/content scripts, an interactive popup UI, a backend server, and an analytics dashboard to track browsing time and website metadata.</p>
+                    <ul class="project-highlights">
+                        <li>Real-time tab activity and DOM metadata tracking via <code>background.js</code> and <code>content.js</code>.</li>
+                        <li>Clean, lightweight browser popup interface (<code>popup.html</code>, <code>popup.css</code>, <code>popup.js</code>).</li>
+                        <li>Dedicated backend server and analytics dashboard for storing and reviewing usage data.</li>
+                        <li>Reduced manual web research time by ~30%.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Chrome Extensions API</span>
+                        <span>DOM Manipulation</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/TIME_TRACKING_CHROME_EX" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="time-tracking-ext"><i class="fas fa-file-alt"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: Image & Audio CAPTCHA Generator -->
+            <div class="project-card fade-in" data-category="completed single python-desktop">
+                <div class="project-img">
+                    <img src="media/Captcha.png" alt="Image and Audio CAPTCHA Generator">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Image &amp; Audio CAPTCHA Generator</h3>
+                    <span class="success-tag"><i class="fab fa-python"></i> Python / Desktop App</span>
+                    <p>A Python desktop application that generates accessible alphanumeric image CAPTCHAs and text-to-speech audio CAPTCHAs.</p>
+                    <ul class="project-highlights">
+                        <li>Built with <code>tkinter</code> GUI for clean desktop interaction.</li>
+                        <li>Generates unique 6-character image challenges (<code>captcha</code>) and 4-digit audio challenges (<code>pyttsx3</code>).</li>
+                        <li>Supports instant regeneration and input validation.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Tkinter</span>
+                        <span>captcha</span>
+                        <span>pyttsx3</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/Image-Audio-Captcha-Generator" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="captcha-generator"><i class="fas fa-file-alt"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: WonderChat App -->
+            <div class="project-card fade-in" data-category="completed grouped fullstack-web">
+                <div class="project-img">
+                    <img src="media/Wonderchat.png" alt="WonderChat App">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>WonderChat App</h3>
+                    <span class="success-tag"><i class="fas fa-comments"></i> Full-Stack Web</span>
+                    <p>A full-stack JavaScript chat application engineered with a modular client-server architecture.</p>
+                    <ul class="project-highlights">
+                        <li>Separated <code>Client</code> and <code>Server</code> modules built primarily in JavaScript (82.6%).</li>
+                        <li>Node.js backend integration with responsive HTML/CSS styling.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/WONDERCHAT_APP" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="wonderchat"><i class="fas fa-file-alt"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: Prashi Care -->
+            <div class="project-card fade-in" data-category="completed single fullstack-web">
+                <div class="project-img">
+                    <img src="media/PRASHI-CARE-LOGO.jpg" alt="Prashi Care"
+                         onerror="this.src='media/website-logo.png'">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Prashi Care – Healthcare Service Platform</h3>
+                    <span class="success-tag"><i class="fas fa-tachometer-alt"></i> 95+ Lighthouse Score</span>
+                    <p>Architected a mobile-first home healthcare platform achieving a 95+ Google Lighthouse score and sub-1.5s load times via Netlify CDN, with a 100% cross-device responsive UI and secure JavaScript workflows.</p>
+                    <div class="project-tags">
+                        <span>Full-Stack Web</span>
+                        <span>HTML5</span>
+                        <span>Tailwind CSS</span>
+                        <span>JavaScript</span>
+                        <span>Netlify CDN</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://prashicare.com" target="_blank" rel="noopener noreferrer" class="link-btn">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://github.com/TheBinaryVision/PC-Website-Showcase" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="media/Prashi-Care-Business-Card.pdf" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fas fa-id-card"></i> Card</a>
+                        <a href="media/Prashi-care-website-qr-code.png" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fas fa-qrcode"></i> QR</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="prashi-care"><i class="fas fa-file-alt"></i> Case Study</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: Faculty Leave Management System -->
+            <div class="project-card fade-in" data-category="completed grouped fullstack-web">
+                <div class="project-img">
+                    <img src="media/leave-managment.png" alt="Faculty Leave Management System"
+                         onerror="this.src='media/website-logo.png'">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Faculty Leave Management System</h3>
+                    <span class="success-tag"><i class="fas fa-chart-line"></i> 40% Faster Approvals</span>
+                    <p>Role-based leave management web app routing faculty requests to HODs with automated email alerts and RBAC—cutting approval turnaround by 40% and eliminating paper workflows for 100+ faculty members.</p>
+                    <div class="project-tags">
+                        <span>Full-Stack Web</span>
+                        <span>Node.js</span>
+                        <span>TypeScript</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>RBAC</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/Leave-Management-System" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="leave-management"><i class="fas fa-file-alt"></i> Case Study</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: NRL Controller Firmware & IoT Diagnostics -->
+            <div class="project-card fade-in" data-category="completed grouped robotics">
+                <div class="project-img">
+                    <img src="media/NRL-img.png" alt="NRL Controller Firmware and IoT Diagnostics">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>NRL Controller Firmware &amp; IoT Diagnostics</h3>
+                    <span class="success-tag"><i class="fas fa-shield-alt"></i> 0 Operational Defects</span>
+                    <p>Patched and stabilized National Robotics League controller firmware, diagnostic logging, and IoT/REST API integrations to eliminate state/timing defects across live tournament deployments.</p>
+                    <div class="project-tags">
+                        <span>Robotics &amp; C++</span>
+                        <span>C++</span>
+                        <span>Arduino</span>
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>IoT Sensors</span>
+                        <span>Git</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/NationalRoboticsLeague-NRL/NRL-NationalRoboticsLeague" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="nrl-firmware"><i class="fas fa-file-alt"></i> Case Study</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adware Prevention Chrome Extension -->
+            <div class="project-card fade-in" data-category="completed single security browser-extension">
+                <div class="project-img">
+                    <img src="media/What-is-adware.jpg" alt="Adware Prevention Chrome Extension"
+                         onerror="this.src='media/website-logo.png'">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Adware Prevention Chrome Extension</h3>
+                    <span class="success-tag"><i class="fas fa-shield-alt"></i> Security / Browser Extension</span>
+                    <p>A security-focused Chrome extension that blocks malicious ad networks and prevents user tracking for a safer browsing experience.</p>
+                    <ul class="project-highlights">
+                        <li>Uses Chrome's <code>declarativeNetRequest</code> API for real-time request blocking.</li>
+                        <li>Logs blocked domains in local storage with a transparent popup UI and dynamic rule updates.</li>
+                        <li>Uses <code>javascript-obfuscator</code> to prevent tampering.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Chrome Extensions API</span>
+                        <span>DeclarativeNetRequest</span>
+                        <span>JavaScript Obfuscator</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/Adware-Attack-Prevantion" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="adware-prevention"><i class="fas fa-file-alt"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Railway Management System -->
+            <div class="project-card fade-in" data-category="completed grouped fullstack-web">
+                <div class="project-img">
+                    <img src="media/railway-management-system.jpeg" alt="Railway Management System">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Railway Management System</h3>
+                    <span class="success-tag"><i class="fas fa-train"></i> Full-Stack Web</span>
+                    <p>A web-based information system designed to streamline railway operations and data management.</p>
+                    <ul class="project-highlights">
+                        <li>Responsive HTML5/CSS3 frontend paired with PHP server-side processing.</li>
+                        <li>MySQL relational database deployed on Apache/XAMPP.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>XAMPP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/Railway-Management-System" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="railway-management"><i class="fas fa-file-alt"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Binary Vision -->
             <div class="project-card fade-in" data-category="completed single">
                 <div class="project-img">
-                    <img src="media/b5a37827-93ed-4e8a-bd8d-29b2979ae29e.jpeg" alt="Binary Vision"
-                         onerror="this.src='https://via.placeholder.com/400x200/7c6aff/ffffff?text=Binary+Vision'">
+                    <img src="media/Binary Vision Logo.png" alt="Binary Vision"
+                         onerror="this.src='media/website-logo.png'">
                     <div class="project-img-overlay"></div>
                 </div>
                 <div class="project-content">
@@ -65,18 +342,14 @@
                         <span>UI/UX</span>
                         <span>CSS</span>
                     </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn">Live Demo <i class="fas fa-external-link-alt"></i></a>
-                        <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
                 </div>
             </div>
 
-            <!-- Project 2 -->
-            <div class="project-card fade-in" data-category="completed grouped">
+            <!-- Real-Time Collab Editor -->
+            <div class="project-card fade-in" data-category="completed grouped fullstack-web">
                 <div class="project-img">
-                    <img src="media/883a7623-22e8-4e24-8e99-8c4a82accf51.jpeg" alt="Collab Editor"
-                         onerror="this.src='https://via.placeholder.com/400x200/38bdf8/ffffff?text=Collab+Editor'">
+                    <img src="media/Collab.png" alt="Collab Editor"
+                         onerror="this.src='media/website-logo.png'">
                     <div class="project-img-overlay"></div>
                 </div>
                 <div class="project-content">
@@ -90,40 +363,16 @@
                         <span>Full Stack</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn">Live Demo <i class="fas fa-external-link-alt"></i></a>
-                        <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://github.com/TheBinaryVision/REAL-TIME-COLLABORATIVE-DOCUMENT-EDITOR" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <button type="button" class="link-btn secondary case-study-btn" data-case-study="collab-editor"><i class="fas fa-file-alt"></i> Case Study</button>
                     </div>
                 </div>
             </div>
 
-            <!-- Project 3 -->
-            <div class="project-card fade-in" data-category="completed single">
-                <div class="project-img">
-                    <img src="media/3616db8d-fa85-4683-8647-6f6e8dc8814c.jpeg" alt="AI Image Gen"
-                         onerror="this.src='https://via.placeholder.com/400x200/c084fc/ffffff?text=AI+Suite'">
-                    <div class="project-img-overlay"></div>
-                </div>
-                <div class="project-content">
-                    <h3>AI Image Generation Suite</h3>
-                    <span class="success-tag"><i class="fas fa-chart-line"></i> 92% Success Rate</span>
-                    <p>A Python pipeline integrating Stable Diffusion models with custom prompt engineering to generate professional-grade studio portraits and fantasy character artwork at scale.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Stable Diffusion</span>
-                        <span>Prompt Eng.</span>
-                        <span>AI / ML</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn">Case Study <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4 — Placeholder for future project -->
+            <!-- Smart Task Manager -->
             <div class="project-card fade-in" data-category="working grouped">
                 <div class="project-img">
-                    <img src="https://via.placeholder.com/400x200/0f172a/38bdf8?text=Task+Manager" alt="Task Manager">
+                    <img src="media/Smart-task-manager.jpeg" alt="Smart Task Manager">
                     <div class="project-img-overlay"></div>
                 </div>
                 <div class="project-content">
@@ -136,17 +385,13 @@
                         <span>MySQL</span>
                         <span>Full Stack</span>
                     </div>
-                    <div class="project-links">
-                        <a href="#" class="link-btn">Coming Soon <i class="fas fa-clock"></i></a>
-                        <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
                 </div>
             </div>
 
-            <!-- Project 5 -->
+            <!-- Contextual AI Chatbot -->
             <div class="project-card fade-in" data-category="completed single">
                 <div class="project-img">
-                    <img src="https://via.placeholder.com/400x200/0f172a/7c6aff?text=Chatbot+UI" alt="Chatbot">
+                    <img src="media/Chatbot.png" alt="Contextual AI Chatbot">
                     <div class="project-img-overlay"></div>
                 </div>
                 <div class="project-content">
@@ -159,17 +404,13 @@
                         <span>API</span>
                         <span>UI/UX</span>
                     </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn">Live Demo <i class="fas fa-external-link-alt"></i></a>
-                        <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
                 </div>
             </div>
 
-            <!-- Project 6 -->
+            <!-- Developer Portfolio v1 -->
             <div class="project-card fade-in" data-category="completed single">
                 <div class="project-img">
-                    <img src="https://via.placeholder.com/400x200/0f172a/c084fc?text=Portfolio+v1" alt="Portfolio">
+                    <img src="media/Portfolio.png" alt="Developer Portfolio v1">
                     <div class="project-img-overlay"></div>
                 </div>
                 <div class="project-content">
@@ -183,8 +424,73 @@
                         <span>Responsive</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" target="_blank" rel="noopener noreferrer" class="link-btn">Live Site <i class="fas fa-external-link-alt"></i></a>
-                        <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://roshan-vishwakarma.netlify.app/" target="_blank" rel="noopener noreferrer" class="link-btn">Live Site <i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://github.com/TheBinaryVision/My-Portfolio" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: Career Tracker App (Study Tracker) -->
+            <div class="project-card fade-in" data-category="completed single fullstack-web">
+                <div class="project-img">
+                    <img src="media/career-tracker-logo.png" alt="Career Tracker App">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Career Tracker App</h3>
+                    <span class="success-tag"><i class="fas fa-road"></i> PWA / Full-Stack Web</span>
+                    <p>A mobile-optimized Progressive Web App (PWA) designed to help users map out, organize, and track their educational roadmaps and learning milestones.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>HTML5</span>
+                        <span>Tailwind CSS</span>
+                        <span>PWA</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://careertrackerapp.netlify.app/" target="_blank" rel="noopener noreferrer" class="link-btn">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://github.com/TheBinaryVision/Career-Tracker-App" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: TestMyDocBasic -->
+            <div class="project-card fade-in" data-category="completed single">
+                <div class="project-img">
+                    <img src="media/mydoc.jpeg" alt="TestMyDocBasic">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>TestMyDocBasic</h3>
+                    <span class="success-tag"><i class="fas fa-file-alt"></i> Document Tool</span>
+                    <p>A lightweight document testing and validation utility hosted on GitHub under TheBinaryVision.</p>
+                    <div class="project-tags">
+                        <span>GitHub</span>
+                        <span>Utility</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/TestMyDocBasic" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added: TheBinaryVision (GitHub Profile Repo) -->
+            <div class="project-card fade-in" data-category="completed single">
+                <div class="project-img">
+                    <img src="media/Binary Vision Logo.png" alt="TheBinaryVision GitHub Profile"
+                         onerror="this.src='media/website-logo.png'">
+                    <div class="project-img-overlay"></div>
+                </div>
+                <div class="project-content">
+                    <h3>TheBinaryVision</h3>
+                    <span class="success-tag"><i class="fab fa-github"></i> GitHub Profile</span>
+                    <p>Personal GitHub profile repository showcasing developer overview, tech stack, and featured open-source repositories.</p>
+                    <div class="project-tags">
+                        <span>Markdown</span>
+                        <span>GitHub</span>
+                        <span>Profile</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/TheBinaryVision/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
                     </div>
                 </div>
             </div>
@@ -208,24 +514,40 @@
         <h2>Let's <span class="gradient-text">Connect</span></h2>
         <p>Like what you see? I'm open to full-time roles, freelance work, and creative collaborations.</p>
         <div class="connect-links">
-            <a href="media/Roshan_VIshwakarma_Software_Engineering_Resume.pdf" target="_blank" rel="noopener noreferrer" class="connect-link primary" download><i class="fas fa-download"></i>Resume</a>
+            <a href="media/Roshan_Vishwakarma_Resume_Dec_2026.pdf" target="_blank" rel="noopener noreferrer" class="connect-link primary" download><i class="fas fa-download"></i> Resume</a>
             <a href="contacts.html" class="connect-link"><i class="fas fa-paper-plane"></i> Send a Message</a>
-            <a href="mailto:roshanvishwakarma1166@example.com" class="connect-link"><i class="fas fa-envelope"></i> E-Mail</a>
-            <a href="https://linkedin.com/in/roshan" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
-            <a href="https://github.com/TheBinaryVision" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-github"></i> GitHub</a>
+            <a href="mailto:roshanvishwakarma1166@gmail.com" class="connect-link"><i class="fas fa-envelope"></i> roshanvishwakarma1166@gmail.com</a>
+            <a href="https://www.linkedin.com/in/naam-roshan/" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            <a href="https://github.com/TheBinaryVision/" target="_blank" rel="noopener noreferrer" class="connect-link"><i class="fab fa-github"></i> GitHub</a>
         </div>
     </div>
     </main>
 
     <footer class="footer">
         <div class="footer-left">
-            <p>© 2025 Roshan Vishwakarma. All Rights Reserved.</p>
+            <p>© 2026 Roshan Vishwakarma. All Rights Reserved.</p>
         </div>
+        <div class="footer-quick-links" aria-label="Footer quick links">
+            <a href="index.html#about">About</a>
+            <a href="exp.html">Experience</a>
+            <a href="projects.html">Projects</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="ach.html#management">Leadership</a>
+            <a href="contacts.html">Contact</a>
+        </div>
+        <button type="button" class="back-to-top-footer" aria-label="Back to top"><i class="fas fa-arrow-up"></i> Back to Top</button>
+        <a href="https://prashicare.com" target="_blank" rel="noopener noreferrer" class="footer-qr-card" aria-label="Scan QR code to visit Prashi Care startup website">
+            <img src="media/Prashi-care-website-qr-code.png" alt="QR code for Prashi Care">
+            <div class="hero-qr-meta">
+                <span class="hero-qr-label">My Startup</span>
+                <span class="hero-qr-title">Prashi Care</span>
+            </div>
+        </a>
         <div class="social-icons">
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/naam-roshan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/TheBinaryVision/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://leetcode.com/u/NaamRoshan/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+            <a href="https://www.hackerrank.com/profile/BinaryVision" target="_blank" rel="noopener noreferrer" aria-label="HackerRank"><i class="fab fa-hackerrank"></i></a>
         </div>
     </footer>
 
